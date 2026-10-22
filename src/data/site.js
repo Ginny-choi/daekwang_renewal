@@ -4,17 +4,14 @@ export const site = {
   name: "대광산업",
   nameEn: "DAEKWANG INDUSTRIAL",
   tagline: "포충기 · 끈끈이 롤트랩 제조",
-  // 문의 폼은 만들지 않는다. 모든 연락 CTA는 전화 링크로 연결한다.
-  phoneHref: "tel:0000000000",
-  phoneLabel: "전화 상담",
-}
+  // 푸터에 기재된 회사 대표 연락처를 사용한다.
+  phoneHref: "tel:0519713353",
+  phoneLabel: "051-971-3353",
+};
 
 // 데스크톱 가로 GNB. 햄버거 메뉴는 모바일에서만 사용한다.
 export const navItems = [
-  { label: "회사소개", href: "#about" },
-  { label: "제품소개", href: "#products" },
-  { label: "적용분야", href: "#fields" },
-  { label: "납품실적", href: "#delivery" },
-  { label: "해충정보", href: "#fields" },
-  { label: "고객지원", href: "#contact" },
-]
+  { label: "회사소개", href: "about" },
+  { label: "제품소개", href: "products" },
+  { label: "고객센터", href: "support" },
+];

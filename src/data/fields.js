@@ -1,28 +1,30 @@
-// 적용 분야 진입점. 사용자 선택 후 추천받는 인터랙션은 만들지 않는다.
-// 각 항목은 큰 제목, 한 줄 설명, '제품 보기' 링크만 제공한다.
+// 사용 장소를 중심으로 정리한다. 공공기관은 장소가 아니라 구매 고객이다.
 export const fields = [
   {
     id: "forest",
-    title: "산림 방제",
-    description: "참나무시들음병 매개충 · 산림 병해충",
-    href: "#products",
-  },
-  {
-    id: "farm",
-    title: "농가·과수",
-    description: "비행성 해충 등",
-    href: "#products",
-  },
-  {
-    id: "park",
-    title: "공원·녹지",
-    description: "산림·생활권 해충",
-    href: "#products",
+    title: "산림·임야",
+    description: "지자체·공공기관이 제품을 구매해 산림 방제 현장에 활용합니다.",
   },
   {
     id: "greenhouse",
-    title: "시설재배",
-    description: "시설재배 환경의 해충",
-    href: "#products",
+    title: "시설재배 온실",
+    description: "작물 재배 공간의 점착 롤트랩 활용 사진을 확인할 수 있습니다.",
+    image: "/images/hero-main-2.jpg",
+    imageAlt: "온실 작물 사이에 설치된 노란 점착 트랩",
+  },
+  {
+    id: "agriculture",
+    title: "농업·과수원",
+    description: "농가와 과수 재배 현장에서 사용할 제품을 살펴봅니다.",
+  },
+  {
+    id: "livestock",
+    title: "축산시설",
+    description: "축사와 축산 사업장에 맞는 제품 정보 영역입니다.",
+  },
+  {
+    id: "business",
+    title: "사업장·작업장",
+    description: "사업장 방제 담당자를 위한 현장별 제품 정보 영역입니다.",
   },
 ]

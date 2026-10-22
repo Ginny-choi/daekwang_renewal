@@ -1,25 +1,20 @@
-import { Phone } from "lucide-react"
+import { ArrowUpRight, Phone } from "lucide-react"
 import { buttonVariants } from "@/components/ui/button"
 import { site } from "@/data/site"
 
 export default function ContactCTA() {
   return (
-    <section id="contact" className="border-t border-line bg-white">
-      <div className="mx-auto flex max-w-content flex-col items-start gap-8 px-5 py-16 lg:flex-row lg:items-center lg:justify-between lg:px-8 lg:py-20">
+    <section id="contact" className="bg-[#f2f0e9] py-14 lg:py-20">
+      <div className="mx-auto flex max-w-content flex-col gap-6 px-5 sm:flex-row sm:items-center sm:justify-between lg:px-8">
         <div>
-          <h2 className="text-3xl font-bold tracking-tight text-ink lg:text-4xl">
-            제품 상담이 필요하신가요?
-          </h2>
-          <p className="mt-4 text-lg text-ink-soft lg:text-xl">
-            현장과 대상 해충을 알려주시면 맞는 제품을 안내해 드립니다.
-          </p>
+          <p className="text-sm font-semibold uppercase tracking-[0.16em] text-forest">CONTACT</p>
+          <h2 className="mt-2 text-2xl font-bold tracking-tight text-ink lg:text-3xl">제품 문의</h2>
+          <p className="mt-2 text-sm text-ink-soft lg:text-base">현장과 제품명을 알려주세요.</p>
         </div>
-        <a
-          href={site.phoneHref}
-          className={buttonVariants({ variant: "primary", size: "lg", className: "shrink-0" })}
-        >
-          <Phone className="h-5 w-5" aria-hidden="true" />
-          전화 상담
+        <a href={site.phoneHref} className={buttonVariants({ variant: "primary", size: "lg", className: "shrink-0" })}>
+          <Phone className="h-4 w-4" aria-hidden="true" />
+          {site.phoneLabel}
+          <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
         </a>
       </div>
     </section>

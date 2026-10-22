@@ -5,7 +5,7 @@ export default {
     extend: {
       colors: {
         forest: {
-          DEFAULT: "#14532d",
+          DEFAULT: "#505B1D",
           deep: "#0f3d21",
           light: "#1b6b3a",
         },
@@ -31,4 +31,4 @@ export default {
     },
   },
   plugins: [],
-}
+};

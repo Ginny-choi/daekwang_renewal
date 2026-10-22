@@ -1,32 +1,28 @@
 import { ArrowRight } from "lucide-react"
-import SectionHeading from "./SectionHeading"
-import ProductGraphic from "./ProductGraphic"
 import { products } from "@/data/products"
 
 export default function Products() {
   return (
-    <section id="products" className="border-b border-line bg-white">
-      <div className="mx-auto max-w-content px-5 py-16 lg:px-8 lg:py-24">
-        <SectionHeading title="주요 제품" />
+    <section id="products" className="bg-white py-16 lg:py-24">
+      <div className="mx-auto max-w-content px-5 lg:px-8">
+        <div className="flex flex-col justify-between gap-4 md:flex-row md:items-end">
+          <div>
+            <p className="text-sm font-semibold uppercase tracking-[0.16em] text-forest">PRODUCTS</p>
+            <h2 className="mt-3 text-3xl font-bold tracking-tight text-ink lg:text-4xl">대표 제품</h2>
+          </div>
+          <a href="/products" className="inline-flex items-center gap-2 text-sm font-semibold text-forest hover:underline">제품 전체보기 <ArrowRight className="h-4 w-4" aria-hidden="true" /></a>
+        </div>
 
-        <div className="mt-12 grid gap-8 md:grid-cols-3">
+        <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {products.map((product) => (
-            <article key={product.id} className="flex flex-col">
-              <div className="overflow-hidden rounded-xl border border-line">
-                <ProductGraphic type={product.graphic} />
+            <a key={product.id} href={`/products/${product.id}`} className="group flex min-h-36 items-center justify-between gap-4 rounded-2xl border border-line bg-[#f8f7f2] p-5 transition-colors hover:border-forest/40 hover:bg-[#f1f3eb] lg:p-6">
+              <div>
+                <p className="text-xs font-semibold uppercase tracking-wide text-forest">{product.category}</p>
+                <h3 className="mt-2 text-xl font-bold text-ink">{product.title}</h3>
+                <p className="mt-2 line-clamp-2 text-sm leading-relaxed text-ink-soft">{product.description}</p>
               </div>
-              <h3 className="mt-6 text-2xl font-bold text-ink">{product.title}</h3>
-              <p className="mt-3 flex-1 text-lg leading-relaxed text-ink-soft">
-                {product.description}
-              </p>
-              <a
-                href={product.href}
-                className="mt-5 inline-flex items-center gap-2 text-lg font-semibold text-forest hover:underline"
-              >
-                제품 상세 보기
-                <ArrowRight className="h-5 w-5" aria-hidden="true" />
-              </a>
-            </article>
+              <ArrowRight className="h-5 w-5 shrink-0 text-forest transition-transform group-hover:translate-x-1" aria-hidden="true" />
+            </a>
           ))}
         </div>
       </div>

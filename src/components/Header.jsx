@@ -1,22 +1,27 @@
-import { useState } from "react"
-import { Menu, X, Phone } from "lucide-react"
-import { buttonVariants } from "@/components/ui/button"
-import { navItems, site } from "@/data/site"
+import { useState } from "react";
+import { Menu, X, Phone } from "lucide-react";
+import { buttonVariants } from "@/components/ui/button";
+import { navItems, site } from "@/data/site";
+
+const LOGO_IMAGE = "/logo.png";
 
 export default function Header() {
-  const [open, setOpen] = useState(false)
+  const [open, setOpen] = useState(false);
 
   return (
     <header className="sticky top-0 z-50 border-b border-line bg-white">
       <div className="mx-auto flex h-20 max-w-content items-center justify-between px-5 lg:px-8">
         {/* 좌측 로고 */}
-        <a href="#top" className="flex flex-col leading-none" aria-label={`${site.name} 홈`}>
-          <span className="text-xl font-bold tracking-tight text-ink lg:text-2xl">
-            {site.name}
-          </span>
-          <span className="mt-1 text-[11px] font-semibold uppercase tracking-[0.18em] text-forest">
-            {site.nameEn}
-          </span>
+        <a
+          href="/"
+          className="flex flex-col leading-none max-w-32"
+          aria-label={`${site.name} 홈`}
+        >
+          <img
+            src={LOGO_IMAGE}
+            alt={site.name}
+            className="h-auto w-auto object-contain"
+          />
         </a>
 
         {/* 데스크톱/태블릿 가로 GNB - 메뉴를 펼쳐서 직관적으로 보여준다 */}
@@ -25,7 +30,7 @@ export default function Header() {
             {navItems.map((item, i) => (
               <li key={`${item.label}-${i}`}>
                 <a
-                  href={item.href}
+                  href={`/${item.href}`}
                   className="text-base font-medium text-ink transition-colors hover:text-forest lg:text-[17px]"
                 >
                   {item.label}
@@ -39,13 +44,9 @@ export default function Header() {
         <div className="hidden items-center gap-4 md:flex lg:gap-5">
           <a
             href={site.phoneHref}
-            className="hidden items-center gap-2 text-lg font-semibold text-ink transition-colors hover:text-forest lg:flex"
+            className={buttonVariants({ variant: "primary" })}
           >
-            <Phone className="h-5 w-5" aria-hidden="true" />
-            {site.phoneLabel}
-          </a>
-          <a href={site.phoneHref} className={buttonVariants({ variant: "primary" })}>
-            제품 문의
+            <Phone className="h-4 w-4" aria-hidden="true" /> 전화 문의
           </a>
         </div>
 
@@ -71,9 +72,12 @@ export default function Header() {
         >
           <ul className="mx-auto max-w-content px-5 py-2">
             {navItems.map((item, i) => (
-              <li key={`m-${item.label}-${i}`} className="border-b border-line last:border-b-0">
+              <li
+                key={`m-${item.label}-${i}`}
+                className="border-b border-line last:border-b-0"
+              >
                 <a
-                  href={item.href}
+                  href={`/${item.href}`}
                   className="block py-4 text-lg font-medium text-ink"
                   onClick={() => setOpen(false)}
                 >
@@ -90,15 +94,9 @@ export default function Header() {
               <Phone className="h-5 w-5" aria-hidden="true" />
               {site.phoneLabel}
             </a>
-            <a
-              href={site.phoneHref}
-              className={buttonVariants({ variant: "primary", size: "lg", className: "w-full" })}
-            >
-              제품 문의
-            </a>
           </div>
         </nav>
       )}
     </header>
-  )
+  );
 }

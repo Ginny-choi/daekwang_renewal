@@ -1,35 +1,23 @@
-import { buttonVariants } from "@/components/ui/button"
-import HeroMedia from "./HeroMedia"
+import { ArrowRight } from "lucide-react"
 
 export default function Hero() {
   return (
-    <section id="top" className="border-b border-line bg-white">
-      <div className="mx-auto grid max-w-content items-center gap-12 px-5 py-16 lg:grid-cols-2 lg:gap-16 lg:px-8 lg:py-24">
-        <div>
-          <p className="text-base font-semibold uppercase tracking-[0.15em] text-forest lg:text-lg">
-            포충기 · 끈끈이 롤트랩 제조
-          </p>
-          <h1 className="mt-5 text-4xl font-bold leading-tight tracking-tight text-ink lg:text-5xl">
-            현장에 맞는 해충 방제 제품을 만듭니다.
-          </h1>
-          <p className="mt-6 max-w-xl text-lg leading-relaxed text-ink-soft lg:text-xl">
-            산림 방제, 농가·과수, 공원·녹지, 시설재배 현장을 위한 포충기와 끈끈이 롤트랩
-            제품 정보를 제공합니다.
-          </p>
-          <div className="mt-9 flex flex-col gap-4 sm:flex-row">
-            <a href="#products" className={buttonVariants({ variant: "primary", size: "lg" })}>
-              제품 소개 보기
-            </a>
-            <a href="#delivery" className={buttonVariants({ variant: "outline", size: "lg" })}>
-              납품실적 보기
-            </a>
-          </div>
-        </div>
-
-        <div className="lg:pl-4">
-          <HeroMedia />
-        </div>
+    <section id="top" className="relative isolate flex min-h-[560px] items-end overflow-hidden bg-forest-deep sm:min-h-[640px] lg:min-h-[calc(100svh-5rem)]">
+      <img src="/images/hero-greenhouse.jpg" alt="작물 사이에 설치된 노란 점착 롤트랩" className="absolute inset-0 -z-20 h-full w-full object-cover object-center" />
+      <div className="absolute inset-0 -z-10 bg-gradient-to-r from-black/75 via-black/35 to-black/5" />
+      <div className="mx-auto w-full max-w-content px-5 pb-14 pt-24 lg:px-8 lg:pb-20">
+        <p className="text-sm font-semibold tracking-[0.16em] text-white/80">DAEKWANG INDUSTRIAL</p>
+        <h1 className="mt-5 max-w-3xl text-4xl font-bold leading-tight tracking-tight text-white sm:text-5xl lg:text-6xl">
+          현장을 지키는 해충 방제 제품을 만듭니다.
+        </h1>
+        <p className="mt-5 max-w-2xl text-base leading-relaxed text-white/90 sm:text-lg">
+          포충기와 끈끈이 롤트랩을 제조해 산림·과수·시설재배 현장에 공급합니다.
+        </p>
+        <a href="/products" className="mt-8 inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-semibold text-ink transition-colors hover:bg-[#f0f0e9]">
+          제품 살펴보기 <ArrowRight className="h-4 w-4" aria-hidden="true" />
+        </a>
       </div>
+      <span className="absolute bottom-6 right-6 text-xs font-medium tracking-[0.12em] text-white/75 sm:right-10">01 / FIELD SOLUTIONS</span>
     </section>
   )
 }
