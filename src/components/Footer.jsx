@@ -1,3 +1,5 @@
+import { site } from "@/data/site";
+
 export default function Footer() {
   return (
     <footer className="border-t border-line bg-[#fffff]">
@@ -7,7 +9,7 @@ export default function Footer() {
             상호명 : 대광산업 <span className="ml-3">대표이사 : 최규하</span>
           </p>
           <p>
-            본사 : 부산광역시 강서구 대저2동 6024-2번지
+            주소 : {site.address}
             <span className="ml-2 whitespace-nowrap">
               TEL :{" "}
               <a href="tel:0519713353" className="hover:underline">
@@ -15,15 +17,6 @@ export default function Footer() {
               </a>
             </span>
             <span className="ml-2 whitespace-nowrap">FAX : 051-971-3354</span>
-          </p>
-          <p>
-            공장 : 부산광역시 강서구 대저2동 5451번지
-            <span className="ml-2 whitespace-nowrap">
-              TEL :{" "}
-              <a href="tel:0519713357" className="hover:underline">
-                051-971-3357
-              </a>
-            </span>
           </p>
           <p className="pt-1 text-xs sm:text-sm">
             COPYRIGHT BY 2011 DAEKWANG INDUSTRIAL. ALL RIGHTS RESERVED.

@@ -1,3 +1,4 @@
+import PestInfo from "./components/PestInfo";
 import Header from "./components/Header";
 import Hero from "./components/Hero";
 import HomeFieldImages from "./components/HomeFieldImages";
@@ -15,18 +16,15 @@ import ProductDetail from "./components/ProductDetail";
 import { products } from "./data/products";
 
 export default function App() {
-  const navigationEntry = performance.getEntriesByType("navigation")[0];
-  if (navigationEntry?.type === "reload" && window.location.pathname !== "/") {
-    window.location.replace("/");
-    return null;
-  }
   const path = window.location.pathname.replace(/\/$/, "") || "/";
   const productId = path.startsWith("/products/") ? path.split("/")[2] : null;
   const product = productId
     ? products.find((item) => item.id === productId)
     : null;
   const isProductPage = path === "/products" || path.startsWith("/products/");
-  const page = path === "/about" ? (
+  const page = path === "/pests" ? (
+    <PestInfo />
+  ) : path === "/about" ? (
     <CompanyPage />
   ) : path === "/support" ? (
     <SupportPage />

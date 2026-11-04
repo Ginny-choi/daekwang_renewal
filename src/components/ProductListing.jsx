@@ -1,3 +1,4 @@
+import ProcurementInfo from "./ProcurementInfo"
 import { ArrowRight } from "lucide-react"
 import { products } from "@/data/products"
 
@@ -39,6 +40,7 @@ export default function ProductListing() {
           </a>
         ))}
       </div>
+      <section className="mx-auto max-w-content px-5 lg:px-8"><ProcurementInfo /></section>
     </main>
   )
 }
