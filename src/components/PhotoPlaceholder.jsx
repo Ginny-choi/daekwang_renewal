@@ -1,6 +1,7 @@
+import { t } from "@/i18n";
 import { ImagePlus } from "lucide-react"
 
-export default function PhotoPlaceholder({ title, className = "", label = "현장 사진 추가 예정" }) {
+export default function PhotoPlaceholder({ title, className = "", label = t("PhotoPlaceholder.175") }) {
   return (
     <div className={`relative flex aspect-[4/3] w-full items-center justify-center overflow-hidden bg-[linear-gradient(135deg,#e8e9df_0%,#f5f4ee_48%,#dce2d4_100%)] ${className}`}>
       <div className="absolute inset-4 rounded-[1.25rem] border border-dashed border-forest/25" />

@@ -1,6 +1,7 @@
+import { t } from "@/i18n";
+import { usePageState } from "@/i18n/usePageState";
 import ProcurementInfo from "./ProcurementInfo";
 import Directions from "./Directions";
-import { useState } from "react";
 import { Factory, Leaf, ShieldCheck, CalendarDays } from "lucide-react";
 import {
   deliveryRecordsByYear,
@@ -10,55 +11,55 @@ import {
 } from "@/data/delivery";
 
 const strengths = [
-  { icon: CalendarDays, title: "1990년부터 운영", text: "현장과 함께 쌓아 온 제조 경험" },
+  { icon: CalendarDays, title: t("CompanyPage.017"), text: t("CompanyPage.018") },
   {
     icon: Factory,
-    title: "제품 제조·공급",
-    text: "자체 제품 제조와 OEM 생산을 진행합니다.",
+    title: t("CompanyPage.019"),
+    text: t("CompanyPage.020"),
   },
   {
     icon: Leaf,
-    title: "다양한 적용 현장",
-    text: "산림·과수원·시설재배 환경을 위한 제품을 공급합니다.",
+    title: t("CompanyPage.021"),
+    text: t("CompanyPage.022"),
   },
   {
     icon: ShieldCheck,
-    title: "자체 개발 접착 기술",
-    text: "특허 등록번호 제10-0992175호",
+    title: t("CompanyPage.023"),
+    text: t("CompanyPage.024"),
   },
 ];
 
 const companyTabs = [
-  { id: "profile", label: "회사소개" },
-  { id: "certificates", label: "인증서" },
-  { id: "delivery", label: "납품실적" },
-  { id: "directions", label: "오시는 길" },
+  { id: "profile", label: t("CompanyPage.025") },
+  { id: "certificates", label: t("CompanyPage.026") },
+  { id: "delivery", label: t("CompanyPage.027") },
+  { id: "directions", label: t("CompanyPage.028") },
 ];
 
 const certificates = [
   {
-    title: "특허증",
-    detail: "제10-0992175호",
+    title: t("CompanyPage.029"),
+    detail: t("CompanyPage.030"),
     src: "/images/certificates/patent.png",
   },
   {
-    title: "시험성적서",
-    detail: "끈끈이 원액 · 슈퍼헌터",
+    title: t("CompanyPage.031"),
+    detail: t("CompanyPage.032"),
     src: "/images/certificates/super-hunter-adhesive-test.png",
   },
   {
-    title: "시험성적서",
-    detail: "끈끈이용 점착제 · 슈퍼롤트랩",
+    title: t("CompanyPage.031"),
+    detail: t("CompanyPage.033"),
     src: "/images/certificates/super-roll-adhesive-test.png",
   },
   {
-    title: "시험성적서",
-    detail: "다자바롤트랩",
+    title: t("CompanyPage.031"),
+    detail: t("CompanyPage.034"),
     src: "/images/certificates/dajaba-roll-test.png",
   },
   {
-    title: "시험성적서",
-    detail: "슈퍼헌터",
+    title: t("CompanyPage.031"),
+    detail: t("CompanyPage.035"),
     src: "/images/certificates/super-hunter-test.png",
   },
 ];
@@ -67,12 +68,8 @@ function DeliveryTable({ records }) {
   if (!records?.length) {
     return (
       <div className="rounded-xl border border-dashed border-line bg-[#fafaf8] px-5 py-8 text-center">
-        <p className="font-semibold text-ink">
-          이 연도의 세부 납품 내역은 아직 없습니다.
-        </p>
-        <p className="mt-2 text-sm leading-relaxed text-ink-soft">
-          연도별 수주처와 납품일 원본을 받으면 이 표에 추가할 수 있습니다.
-        </p>
+        <p className="font-semibold text-ink">{t("CompanyPage.036")}</p>
+        <p className="mt-2 text-sm leading-relaxed text-ink-soft">{t("CompanyPage.037")}</p>
       </div>
     );
   }
@@ -88,18 +85,10 @@ function DeliveryTable({ records }) {
       <table className="w-full min-w-[650px] border-collapse text-center text-sm sm:text-base">
         <thead className="bg-[#d9e9ec] text-ink">
           <tr>
-            <th scope="col" className="border border-line px-4 py-3 font-bold">
-              수요기관
-            </th>
-            <th scope="col" className="border border-line px-4 py-3 font-bold">
-              납품요구일자
-            </th>
-            <th scope="col" className="border border-line px-4 py-3 font-bold">
-              수요기관
-            </th>
-            <th scope="col" className="border border-line px-4 py-3 font-bold">
-              납품요구일자
-            </th>
+            <th scope="col" className="border border-line px-4 py-3 font-bold">{t("CompanyPage.038")}</th>
+            <th scope="col" className="border border-line px-4 py-3 font-bold">{t("CompanyPage.039")}</th>
+            <th scope="col" className="border border-line px-4 py-3 font-bold">{t("CompanyPage.038")}</th>
+            <th scope="col" className="border border-line px-4 py-3 font-bold">{t("CompanyPage.039")}</th>
           </tr>
         </thead>
         <tbody>
@@ -129,7 +118,7 @@ function DeliveryTable({ records }) {
 }
 
 function DeliveryPanel() {
-  const [year, setYear] = useState(deliveryYears[0]);
+  const [year, setYear] = usePageState("year", String(deliveryYears[0]), deliveryYears.map(String));
   const records = deliveryRecordsByYear[year];
 
   return (
@@ -148,54 +137,45 @@ function DeliveryPanel() {
         <label
           htmlFor="delivery-year"
           className="text-base font-bold text-ink sm:text-lg"
-        >
-          납품 연도 선택
-        </label>
+        >{t("CompanyPage.040")}</label>
         <select
           id="delivery-year"
           value={year}
-          onChange={(event) => setYear(Number(event.target.value))}
+          onChange={(event) => setYear(event.target.value)}
           className="min-h-12 min-w-52 cursor-pointer rounded-lg border-2 border-[#767b6c] bg-white px-4 py-2 text-base font-semibold text-ink shadow-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest"
         >
           {deliveryYears.map((item) => (
             <option key={item} value={item}>
-              {item}년
-            </option>
+              {item}{t("CompanyPage.041")}</option>
           ))}
         </select>
         {records?.length > 0 && (
-          <span className="text-base text-ink-soft">
-            이 연도 납품요구 {records.length}건
-          </span>
+          <span className="text-base text-ink-soft">{t("CompanyPage.042")}{records.length}{t("CompanyPage.043")}</span>
         )}
       </div>
       <div className="mt-5 flex flex-wrap items-baseline justify-between gap-2">
-        <h3 className="text-xl font-bold text-ink">{year}년 조달청 납품실적</h3>
+        <h3 className="text-xl font-bold text-ink">{year}{t("CompanyPage.044")}</h3>
         {records?.length > 0 && (
-          <span className="text-sm font-semibold text-ink-soft">
-            총 {records.length}건
-          </span>
+          <span className="text-sm font-semibold text-ink-soft">{t("CompanyPage.045")}{records.length}{t("CompanyPage.043")}</span>
         )}
       </div>
       <div className="mt-4">
         <DeliveryTable records={records} />
       </div>
-      <p className="mt-3 text-sm leading-relaxed text-ink-soft">
-        * 제공된 조달청 자료의 수요기관과 납품요구일자를 연도별로 정리했습니다.
-      </p>
+      <p className="mt-3 text-sm leading-relaxed text-ink-soft">{t("CompanyPage.046")}</p>
     </div>
   );
 }
 
 export default function CompanyPage() {
-  const [activeTab, setActiveTab] = useState("profile");
+  const [activeTab, setActiveTab] = usePageState("tab", "profile", companyTabs.map(tab => tab.id));
 
   return (
     <main className="bg-white pb-20">
       <section className="relative isolate flex min-h-[360px] items-end overflow-hidden bg-forest-deep sm:min-h-[430px]">
         <img
           src="/images/company/forest-environment.png"
-          alt="햇살이 비치는 푸른 참나무 숲"
+          alt={t("CompanyPage.047")}
           className="absolute inset-0 -z-20 h-full w-full object-cover"
         />
         <div className="absolute inset-0 -z-10 bg-gradient-to-r from-black/70 via-black/30 to-transparent" />
@@ -203,18 +183,14 @@ export default function CompanyPage() {
           <p className="text-sm font-semibold tracking-[0.16em] text-white/75">
             ABOUT DAEKWANG
           </p>
-          <h1 className="mt-3 text-4xl font-bold text-white sm:text-5xl">
-            회사소개
-          </h1>
-          <p className="mt-4 max-w-2xl text-base leading-relaxed text-white/90 sm:text-lg">
-            자연을 생각하는 기술로 산림과 농업 현장을 함께 지킵니다.
-          </p>
+          <h1 className="mt-3 text-4xl font-bold text-white sm:text-5xl">{t("CompanyPage.025")}</h1>
+          <p className="mt-4 max-w-2xl text-base leading-relaxed text-white/90 sm:text-lg">{t("CompanyPage.048")}</p>
         </div>
       </section>
       <div className="sticky top-20 z-30 border-b border-line bg-white/95 backdrop-blur">
         <div
           role="tablist"
-          aria-label="회사 정보"
+          aria-label={t("CompanyPage.049")}
           className="mx-auto flex max-w-content gap-6 overflow-x-auto px-5 lg:px-8"
         >
           {companyTabs.map((tab) => (
@@ -233,12 +209,10 @@ export default function CompanyPage() {
       </div>
       {activeTab === "profile" && (
         <section className="mx-auto max-w-content px-5 py-12 lg:px-8 lg:py-16">
-          <h2 className="text-2xl font-bold tracking-tight text-ink sm:text-3xl">
-            자연을 생각하는 기업, 대광산업
-          </h2>
+          <h2 className="text-2xl font-bold tracking-tight text-ink sm:text-3xl">{t("CompanyPage.050")}</h2>
           <div className="mt-6 max-w-4xl space-y-5 text-base leading-loose text-ink-soft sm:text-lg">
-            <p>대광산업은 1990년부터 운영해 온 포충기·끈끈이 롤트랩 제조 기업입니다. 자체 개발 접착 기술을 바탕으로 자체 제품 제조와 OEM 생산을 진행합니다.</p>
-            <p>특허 등록번호 제10-0992175호를 보유하고 있으며, 산림·과수원·시설재배 등 다양한 현장을 위한 방제 제품을 공급합니다.</p>
+            <p>{t("CompanyPage.051")}</p>
+            <p>{t("CompanyPage.052")}</p>
           </div>
           <div className="mt-7 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {strengths.map(({ icon: Icon, title, text }) => (
@@ -259,9 +233,7 @@ export default function CompanyPage() {
       {activeTab === "directions" && <Directions />}
       {activeTab === "certificates" && (
         <section className="mx-auto max-w-content px-5 py-12 lg:px-8 lg:py-16">
-          <h2 className="text-2xl font-bold tracking-tight text-ink sm:text-3xl">
-            보유 인증서 및 시험성적서
-          </h2>
+          <h2 className="text-2xl font-bold tracking-tight text-ink sm:text-3xl">{t("CompanyPage.053")}</h2>
           <div className="mt-7 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {certificates.map((certificate) => (
               <article
@@ -286,13 +258,9 @@ export default function CompanyPage() {
       )}
       {activeTab === "delivery" && (
         <section className="mx-auto max-w-content px-5 py-12 lg:px-8 lg:py-16">
-          <h2 className="text-2xl font-bold tracking-tight text-ink sm:text-3xl">
-            조달청 납품실적
-          </h2>
+          <h2 className="text-2xl font-bold tracking-tight text-ink sm:text-3xl">{t("CompanyPage.054")}</h2>
           <p className="mt-3 text-sm leading-relaxed text-ink-soft">
-            {deliverySummary.note} · 연도를 선택해 수요기관과 납품요구일자를
-            확인할 수 있습니다.
-          </p>
+            {deliverySummary.note}{t("CompanyPage.055")}</p>
           <div className="mt-7">
             <ProcurementInfo />
           </div>

@@ -1,3 +1,4 @@
+import { stripLocale } from "./i18n/routing.js";
 import PestInfo from "./components/PestInfo";
 import Header from "./components/Header";
 import Hero from "./components/Hero";
@@ -16,7 +17,7 @@ import ProductDetail from "./components/ProductDetail";
 import { products } from "./data/products";
 
 export default function App() {
-  const path = window.location.pathname.replace(/\/$/, "") || "/";
+  const path = stripLocale(window.location.pathname);
   const productId = path.startsWith("/products/") ? path.split("/")[2] : null;
   const product = productId
     ? products.find((item) => item.id === productId)

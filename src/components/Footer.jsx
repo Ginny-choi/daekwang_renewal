@@ -1,3 +1,4 @@
+import { t } from "@/i18n";
 import { site } from "@/data/site";
 
 export default function Footer() {
@@ -5,11 +6,9 @@ export default function Footer() {
     <footer className="border-t border-line bg-[#fffff]">
       <div className="mx-auto flex max-w-content flex-col-reverse items-start justify-between gap-8 px-4 py-2 sm:flex-row sm:items-center lg:px-8 lg:py-10">
         <div className="min-w-0 space-y-1 text-sm leading-relaxed text-ink-soft sm:text-[15px]">
-          <p className="font-semibold text-ink">
-            상호명 : 대광산업 <span className="ml-3">대표이사 : 최규하</span>
+          <p className="font-semibold text-ink">{t("Footer.081")}<span className="ml-3">{t("Footer.082")}</span>
           </p>
-          <p>
-            주소 : {site.address}
+          <p>{t("Footer.083")}{site.address}
             <span className="ml-2 whitespace-nowrap">
               TEL :{" "}
               <a href="tel:0519713353" className="hover:underline">
@@ -30,7 +29,7 @@ export default function Footer() {
         </div>
         <img
           src="/logo.png"
-          alt="대광산업 Since 1990 Industry"
+          alt={t("Footer.084")}
           className="h-auto w-44 shrink-0 object-contain sm:w-48 lg:w-52"
         />
       </div>

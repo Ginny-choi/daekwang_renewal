@@ -6,8 +6,9 @@
   "packageManager": "pnpm@12.3.4",
   "scripts": {
     "dev": "vite --host",
-    "build": "vite build",
-    "preview": "vite preview --host"
+    "build": "vite build && node scripts/prerender.mjs",
+    "preview": "vite preview --host",
+    "test": "node --test scripts/*.test.mjs"
   },
   "dependencies": {
     "class-variance-authority": "^0.7.1",

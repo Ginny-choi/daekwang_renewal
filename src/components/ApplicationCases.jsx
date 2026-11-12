@@ -1,3 +1,4 @@
+import { t } from "@/i18n";
 import { ArrowUpRight } from "lucide-react"
 import { deliveryStats } from "@/data/delivery"
 import PhotoPlaceholder from "./PhotoPlaceholder"
@@ -5,13 +6,13 @@ import PhotoPlaceholder from "./PhotoPlaceholder"
 const cases = [
   {
     id: "greenhouse",
-    title: "시설재배 온실",
-    caption: "점착 롤트랩 활용 사진",
+    title: t("ApplicationCases.001"),
+    caption: t("ApplicationCases.002"),
     image: "/images/hero-main-2.jpg",
-    alt: "작물 사이에 설치된 노란 점착 롤트랩",
+    alt: t("ApplicationCases.003"),
   },
-  { id: "forest", title: "산림 방제 현장", caption: "현장 사진 추가 자리" },
-  { id: "delivery", title: "공공기관 납품 사례", caption: "납품 사진 추가 자리" },
+  { id: "forest", title: t("ApplicationCases.004"), caption: t("ApplicationCases.005") },
+  { id: "delivery", title: t("ApplicationCases.006"), caption: t("ApplicationCases.007") },
 ]
 
 export default function ApplicationCases() {
@@ -21,11 +22,9 @@ export default function ApplicationCases() {
         <div className="flex flex-col justify-between gap-4 md:flex-row md:items-end">
           <div>
             <p className="text-sm font-semibold uppercase tracking-[0.16em] text-forest">FIELD & DELIVERY</p>
-            <h2 className="mt-3 text-3xl font-bold tracking-tight text-ink lg:text-4xl">적용 현장과 납품 사례</h2>
+            <h2 className="mt-3 text-3xl font-bold tracking-tight text-ink lg:text-4xl">{t("ApplicationCases.008")}</h2>
           </div>
-          <p className="max-w-lg text-sm leading-relaxed text-ink-soft lg:text-base">
-            현장 사진과 납품 사례를 나란히 보여줄 수 있도록 갤러리 형태로 구성했습니다.
-          </p>
+          <p className="max-w-lg text-sm leading-relaxed text-ink-soft lg:text-base">{t("ApplicationCases.009")}</p>
         </div>
 
         <div className="mt-8 grid gap-4 md:grid-cols-3">
@@ -55,9 +54,7 @@ export default function ApplicationCases() {
             </div>
           ))}
         </div>
-        <p className="mt-4 text-xs leading-relaxed text-ink-soft">
-          지자체·공공기관은 구매 주체이며, 이곳의 납품 실적은 확인된 집계 정보만 표시합니다. 개별 현장 이미지는 자료 확보 후 추가합니다.
-        </p>
+        <p className="mt-4 text-xs leading-relaxed text-ink-soft">{t("ApplicationCases.010")}</p>
       </div>
     </section>
   )

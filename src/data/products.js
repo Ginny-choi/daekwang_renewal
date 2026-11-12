@@ -1,280 +1,305 @@
+import { t } from "@/i18n";
 // 제공 자료에 따른 제품 정보
 export const products = [
   {
-    "id": "super-roll-trap",
-    "title": "슈퍼롤트랩",
-    "category": "끈끈이 롤트랩",
-    "description": "산림·과수 현장에서 나무줄기를 타고 오르는 해충을 포획하는 수목용 롤트랩입니다.",
-    "summary": "산림·과수용 수목 끈끈이 롤트랩",
-    "image": "/images/products/super-roll-trap.jpg",
-    "detail": "우리나라 산림의 병해충과 과수나무의 유해해충은 지구 온난화 및 이상기온으로 해충의 개체수가 매년 급증하고 있어 산림건강과 과수농가의 막대한 피해가 발생하고 있습니다.\n대광산업이 야심차게 개발한 슈퍼 만능 롤트랩은 산림청 및 과수농가의 많은 사랑을 받는 제품입니다.",
-    "usage": "방제방법은 알에서 깬 약충(1~3령)이 발생하는 시기(5~6월)와 알을 낳기 전(9월)에 적용약제(스미치온 수화제, 스토네트 수용성입제 등)를 뿌려주고 나무줄기를 기어오르는 습성이 있기 때문에 나무 밑동 50~100cm 높이에 끈끈이 트랩을 설치하는 것 입니다.",
-    "cases": "슈퍼 롤트랩 설치사례\n동두천 롤트랩 설치 장면\n\n슈퍼 롤트랩 방제효과\n복숭아 과수원 (좀벌레, 응애, 유해해충 등)\n사과농장 (좀벌레, 응애, 유해해충 등)",
-    "specs": [
-      "1호 : 10cm × 100m",
-      "2호 : 20cm × 100m",
-      "3호 : 30cm × 100m"
+    id: "super-roll-trap",
+    title: t("PestInfo.132"),
+    category: t("ProductFamilies.198"),
+    description:
+      t("products.407"),
+    summary: t("products.408"),
+    image: "/images/products/super-roll-trap.jpg",
+    detail:
+      t("products.409"),
+    usage:
+      t("products.410"),
+    cases:
+      t("products.411"),
+    specs: [t("products.412"), t("products.413"), t("products.414")],
+    casePhotos: [
+      {
+        src: "/images/cases/super-roll-gallery/case-01.jpg",
+        alt: t("products.415"),
+        caption: t("products.416"),
+      },
+      {
+        src: "/images/cases/super-roll-gallery/case-02.jpg",
+        alt: t("products.417"),
+        caption: t("products.418"),
+      },
+      {
+        src: "/images/cases/super-roll-gallery/case-03.jpg",
+        alt: t("products.419"),
+        caption: t("products.420"),
+      },
+      {
+        src: "/images/cases/super-roll-gallery/case-04.jpg",
+        alt: t("products.421"),
+        caption: t("products.422"),
+      },
+      {
+        src: "/images/cases/super-roll-gallery/case-05.jpg",
+        alt: t("products.423"),
+        caption: t("products.424"),
+      },
+      {
+        src: "/images/cases/super-roll-gallery/case-06.jpg",
+        alt: t("products.425"),
+        caption: t("products.426"),
+      },
+      {
+        src: "/images/cases/super-roll-gallery/case-07.jpg",
+        alt: t("products.427"),
+        caption: t("products.428"),
+      },
+      {
+        src: "/images/cases/super-roll-gallery/case-08.jpg",
+        alt: t("products.429"),
+        caption: t("products.430"),
+      },
+      {
+        src: "/images/cases/super-roll-gallery/case-09.jpg",
+        alt: t("products.431"),
+        caption: t("products.432"),
+        thumbnailScale: 1.9,
+      },
+      {
+        src: "/images/cases/super-roll-trap-install.jpg",
+        alt: t("products.433"),
+        caption: t("products.434"),
+      },
+      {
+        src: "/images/cases/super-roll-trap-effect-orchard.jpg",
+        alt: t("HomeFieldImages.107"),
+        caption: t("products.435"),
+      },
+      {
+        src: "/images/cases/super-roll-trap-effect-peach.jpg",
+        alt: t("products.436"),
+        caption: t("products.437"),
+      },
     ],
-    "casePhotos": [
-      {
-        "src": "/images/cases/super-roll-gallery/case-01.jpg",
-        "alt": "슈퍼롤트랩 온실 외부 전경",
-        "caption": "온실 외부 전경"
-      },
-      {
-        "src": "/images/cases/super-roll-gallery/case-02.jpg",
-        "alt": "슈퍼롤트랩 수목 점착면 포집 모습",
-        "caption": "수목 점착면 포집 모습"
-      },
-      {
-        "src": "/images/cases/super-roll-gallery/case-03.jpg",
-        "alt": "슈퍼롤트랩 산림 수목 설치",
-        "caption": "산림 수목 설치"
-      },
-      {
-        "src": "/images/cases/super-roll-gallery/case-04.jpg",
-        "alt": "슈퍼롤트랩 시설재배 하우스 설치",
-        "caption": "시설재배 하우스 설치"
-      },
-      {
-        "src": "/images/cases/super-roll-gallery/case-05.jpg",
-        "alt": "슈퍼롤트랩 도로변 수목 설치",
-        "caption": "도로변 수목 설치"
-      },
-      {
-        "src": "/images/cases/super-roll-gallery/case-06.jpg",
-        "alt": "슈퍼롤트랩 시설 외부 롤트랩 설치",
-        "caption": "시설 외부 롤트랩 설치"
-      },
-      {
-        "src": "/images/cases/super-roll-gallery/case-07.jpg",
-        "alt": "슈퍼롤트랩 축사 내부 롤트랩 설치",
-        "caption": "축사 내부 롤트랩 설치"
-      },
-      {
-        "src": "/images/cases/super-roll-gallery/case-08.jpg",
-        "alt": "슈퍼롤트랩 온실 상부 롤트랩 설치",
-        "caption": "온실 상부 롤트랩 설치"
-      },
-      {
-        "src": "/images/cases/super-roll-gallery/case-09.jpg",
-        "alt": "슈퍼롤트랩 온실 내부 롤트랩 설치",
-        "caption": "온실 내부 롤트랩 설치",
-        "thumbnailScale": 1.9
-      },
-      {
-        "src": "/images/cases/super-roll-trap-install.jpg",
-        "alt": "산림 나무 밑동에 슈퍼롤트랩을 설치하는 모습",
-        "caption": "산림 현장 설치"
-      },
-      {
-        "src": "/images/cases/super-roll-trap-effect-orchard.jpg",
-        "alt": "과수 나무 줄기에 설치된 슈퍼롤트랩",
-        "caption": "과수원 적용"
-      },
-      {
-        "src": "/images/cases/super-roll-trap-effect-peach.jpg",
-        "alt": "복숭아 과수원 나무에 설치된 슈퍼롤트랩",
-        "caption": "복숭아 과수원"
-      }
+    locations: [
+      t("products.438"),
+      t("products.439"),
+      t("products.440"),
+      t("products.441"),
     ],
-    "locations": [
-      "산림청 산림병해충(참나무 시들음병, 소나무 재선충병 등)",
-      "시청, 구청, 농촌기술센터, 임업, 수목원 등(유해해충, 중국매미)",
-      "과수농가의 유해해충(사과, 배, 감, 자두, 복숭아, 대추, 밤, 참나무 등)",
-      "아파트 단지 조경수, 학교 조경수, 군부대 조경수 등"
-    ]
   },
   {
-    "id": "dajaba-roll-trap",
-    "title": "다자바롤트랩",
-    "category": "끈끈이 롤트랩",
-    "description": "나무줄기를 타고 오르는 꽃매미 약충을 포집하는 수목용 점착 롤트랩입니다.",
-    "summary": "꽃매미 약충 포집용 수목 롤트랩",
-    "image": "/images/products/dajaba-roll-trap.jpg",
-    "detail": "최근 끈끈이를 이용한 방제효과가 입증되어 각 관계기관에서 사용 중이나 현재 사용중인 황색 끈끈이 롤트랩은 참나무 시들음 병의 매개충인 광릉긴나무좀을 포획하기 위해 개발된 제품으로 방제효과가 미비하여, 현장시험을 통해 기존 참나무 시들음병 방제용 끈끈이와 차별화된, 꽃매미 방제용 다자바 롤트랩을 개발하였습니다. \n\n알에서 깬 후 나무 줄기를 기어오르는 꽃매미를 포획할 수 있고, 복합방제로 약제 살포 후 수목에 설치하면 높은 곳에 있던 꽃매미가 떨어진 후 다시 기어오를 때 포획 가능하며, 무독성, 무공해, 친환경 제품으로 약제살포가 제한적인 유기농가나 도심지역,공원 등 설치가 용이 합니다.",
-    "usage": "(약충~성충시기 설치요망)\n1. 설치대상 수목의 주변정리\n2. 밑동에서 50cm~1.5m 높이에 감은 후 고정",
-    "cases": "과수농가/도심지역 설치 및 방제사례",
-    "specs": [
-      "1종 : 폭 20cm × 길이50m",
-      "2종 : 폭 10cm × 길이50m"
+    id: "dajaba-roll-trap",
+    title: t("CompanyPage.034"),
+    category: t("ProductFamilies.198"),
+    description:
+      t("products.442"),
+    summary: t("products.443"),
+    image: "/images/products/dajaba-roll-trap.jpg",
+    detail:
+      t("products.444"),
+    usage:
+      t("products.445"),
+    cases: t("products.446"),
+    specs: [t("products.447"), t("products.448")],
+    casePhotos: [
+      {
+        src: "/images/cases/dajaba-roll-trap-gallery/case-01.jpg",
+        alt: t("products.449"),
+        caption: t("products.449"),
+      },
+      {
+        src: "/images/cases/dajaba-roll-trap-gallery/case-02.jpg",
+        alt: t("products.450"),
+        caption: t("products.450"),
+      },
+      {
+        src: "/images/cases/dajaba-roll-trap-gallery/case-03.jpg",
+        alt: t("products.451"),
+        caption: t("products.451"),
+      },
+      {
+        src: "/images/cases/dajaba-roll-trap-gallery/case-04.jpg",
+        alt: t("products.452"),
+        caption: t("products.452"),
+      },
+      {
+        src: "/images/cases/dajaba-roll-trap-gallery/case-05.jpg",
+        alt: t("products.453"),
+        caption: t("products.453"),
+      },
+      {
+        src: "/images/cases/dajaba-roll-trap-gallery/case-06.jpg",
+        alt: t("products.454"),
+        caption: t("products.454"),
+      },
+      {
+        src: "/images/cases/dajaba-roll-trap-gallery/case-07.jpg",
+        alt: t("products.455"),
+        caption: t("products.455"),
+      },
     ],
-    "casePhotos": [
-      {
-        "src": "/images/cases/dajaba-roll-trap-gallery/case-01.jpg",
-        "alt": "과수원 수목 설치",
-        "caption": "과수원 수목 설치"
-      },
-      {
-        "src": "/images/cases/dajaba-roll-trap-gallery/case-02.jpg",
-        "alt": "꽃매미 약충 포집",
-        "caption": "꽃매미 약충 포집"
-      },
-      {
-        "src": "/images/cases/dajaba-roll-trap-gallery/case-03.jpg",
-        "alt": "포도나무 줄기 설치",
-        "caption": "포도나무 줄기 설치"
-      },
-      {
-        "src": "/images/cases/dajaba-roll-trap-gallery/case-04.jpg",
-        "alt": "펼친 롤트랩 포집 사례",
-        "caption": "펼친 롤트랩 포집 사례"
-      },
-      {
-        "src": "/images/cases/dajaba-roll-trap-gallery/case-05.jpg",
-        "alt": "수목 줄기 포집 사례",
-        "caption": "수목 줄기 포집 사례"
-      },
-      {
-        "src": "/images/cases/dajaba-roll-trap-gallery/case-06.jpg",
-        "alt": "현장 포집 사례",
-        "caption": "현장 포집 사례"
-      },
-      {
-        "src": "/images/cases/dajaba-roll-trap-gallery/case-07.jpg",
-        "alt": "점착면 포집 모습",
-        "caption": "점착면 포집 모습"
-      }
+    features: [
+      t("products.456"),
+      t("products.457"),
+      t("products.458"),
+      t("products.459"),
+      t("products.460"),
     ],
-    "features": [
-      "평범한 황색으로 도심지의 미관상 문제 최소화",
-      "접착면 재료가 종이 재질로 고온에 늘어짐 현상 없음",
-      "끈끈이 원액이 건성으로 신체나 옷에 눌러 붙지 않음",
-      "건성 끈끈이액 사용으로 고온에서도 액이 흘러내림이 없음",
-      "외면 끈끈이 제작으로 제거시 완전 제거 가능"
-    ],
-    "material": "기름종이의 단면에 점착성분의 끈끈이 액을 도포 후 보빈에 권취하여 롤 타입 제작"
+    material:
+      t("products.461"),
   },
   {
-    "id": "al-super-hunter",
-    "title": "알슈퍼헌터",
-    "category": "꽃매미 알집 코팅제",
-    "description": "\"친환경\" 무독성 · 무공해 제품",
-    "summary": "꽃매미는 포도 등 과원에 발생하여 알에서 깨어나오기 전부터 방제하기 위한 무독성 코팅원액",
-    "image": "/images/products/al-super-hunter.jpg",
-    "detail": "중국꽃매미는 성충 한 마리가 약 500개 정도의 알을 낳아 활동하므로 알집제거는 필수적인 방제방법입니다.\n현재 알집제거는 긁어내거나 문질러 터트리는 방법을 사용하는데, 긁어내면 알이 낱개로 수풀에 떨어져 부화하므로 방제효과가 떨어지며, 문질러 터트리는 방법은 위생적인 문제점이 있어 알집제거용 코팅원액을 개발하였습니다.",
-    "usage": "사용방법(12월~4월경 사용)\n1. 알집위에 붓을 이용해 발라준다.\n2. 24시간 경과 후 원액이 굳어 부화 불가능",
-    "cases": "꽃매미 알집 도포 사례",
-    "features": [
-      "꽃매미의 월동시기를 활용하여 코팅원액을 알집위에 발라주면 알집위에 코팅막이 형성되어 산소공급을 차단하며, 단단하게 굳어 버리기 때문에 약충이 알을 깨고 나오지 못하고 100% 죽게됩니다."
+    id: "al-super-hunter",
+    title: t("products.462"),
+    category: t("products.463"),
+    description: t("products.464"),
+    summary:
+      t("products.465"),
+    image: "/images/products/al-super-hunter.jpg",
+    detail:
+      t("products.466"),
+    usage:
+      t("products.467"),
+    cases: t("products.468"),
+    features: [
+      t("products.469"),
     ],
-    "precautions": [
-      "직사광선을 피해 사용하시고 개봉후 반드시 뚜껑을 닫아 그늘진 곳에 보관",
-      "인체 및 동물의 털에 묻었을 때 식용유나 기타 오일로 닦으신 다음 비누로 씻어 주십시오."
+    precautions: [
+      t("products.470"),
+      t("products.471"),
     ],
-    "specs": [
-      "포장단위 : 1000mL×20=20L/BOX",
-      "크기 : 490×325×225/BOX",
-      "중량 : 18kg/BOX"
-    ]
+    specs: [
+      t("products.472"),
+      t("products.473"),
+      t("products.474"),
+    ],
   },
   {
-    "id": "mouse-hunter",
-    "title": "마우스헌터",
-    "category": "유인·점착 트랩",
-    "description": "쥐·파리·바퀴 등 유해해충을 유인·포획하는 점착 트랩입니다.",
-    "summary": "쥐·파리·바퀴 포획용 점착 트랩",
-    "image": "/images/products/mouse-hunter.jpg",
-    "detail": "본 제품은 쥐, 파리, 바퀴, 개미 등 유해해충을 강력하게 유인포획하는 제품으로, 최고의 유인제를 혼합한 무공해, 무독성 친환경 제품입니다.\n최고의 유인제와 초강력 점착력을 보장합니다.",
-    "usage": "제공된 설명 자료에는 별도의 사용·설치방법이 기재되어 있지 않습니다.",
-    "cases": "쥐·파리 포획 사례",
-    "specs": [
-      "포장단위 : 2×10×10=200/BOX",
-      "크기 : 510×280×410/BOX",
-      "중량 : 16kg/BOX"
-    ]
-  },
-  {
-    "id": "fly-hunter",
-    "title": "바퀴파리 사냥꾼",
-    "category": "유인·점착 트랩",
-    "description": "바퀴·파리·개미 등 유해해충을 포획하는 평면형·입체형 점착 트랩입니다.",
-    "summary": "바퀴·파리·개미 등 유해해충 포획용",
-    "image": "/images/products/fly-hunter.jpg",
-    "detail": "본 제품은 바퀴 뿐만 아니라 파리 및 개미 등 유해해충을 포획하기 위해 만들어진 무공해 친환경 끈끈이로 편리한 사용방법과 초강력의 점착력과 오랜 지속성을 자랑합니다.\n미관이 산뜻하여 어느곳에 두어도 잘 어울립니다.",
-    "usage": "평면타입 설치\n바퀴 및 개미 등을 포획하는 방법으로 평평하게 설치를 하신 후 참기름 한 방울이나 설탕 또는 과자등 먹이를 조금 놓아두면 포획력이 더욱 증대 됩니다.\n\n입체타입 설치\n점착판을 고정판 4곳의 홈에 끼워 파리 등을 포획시 사용합니다.\n파리가 많은 곳에 놓아 두시거나, 구멍을 이용하여 벽, 천장에 매달아 사용하세요.",
-    "cases": "평면타입 설치 / 입체타입 설치",
-    "specs": [
-      "DK1101 · 포장단위 : 3×10×10=300/BOX · 크기 : 130×160×275/BOX · 중량 : 8kg/BOX",
-      "DK1103 · 포장단위 : 10×5×10=500/BOX · 크기 : 595×250×280/BOX · 중량 : 13kg/BOX"
-    ]
-  },
-  {
-    "id": "house-trap",
-    "title": "하우스 트랩",
-    "category": "시설재배용 점착 트랩",
-    "description": "비닐하우스 재배 작물에 피해를 주는 해충을 포획하는 점착 트랩입니다.",
-    "summary": "시설재배 해충 포획용 점착 트랩",
-    "image": "/images/products/house-trap.jpg",
-    "detail": "무독성, 무공해 초강력 유인 점착제로 제조 되었으며 오랜 지속력을 보장하여 비닐하우스에서 농작물의 피해를 주는 응애, 온실가루이, 총채벌레, 아메리카 굴파리 등 유해해충 포획 및 박멸에 탁월하며, 농약 사용량을 줄여줍니다.",
-    "usage": "모종 재배시에도 바닥에 깔아두면 뿐만 아니라, 등면을 기어오르는 응애를 완벽하게 제거할 수 있으며 1평당 1개 정도로 하우스의 보강대에 설치하여 사용합니다.",
-    "cases": "노란색·흰색 점착판의 현장 설치 및 포집 사례",
-    "specs": [
-      "포장단위 : 50×10=500/BOX",
-      "크기 : 450×330×200/BOX",
-      "중량 : 19kg/BOX"
+    id: "mouse-hunter",
+    title: t("products.475"),
+    category: t("products.476"),
+    description: t("products.477"),
+    summary: t("products.478"),
+    image: "/images/products/dajaba-v1.png",
+    detail:
+      t("products.479"),
+    usage:
+      t("products.480"),
+    cases: t("products.481"),
+    specs: [
+      t("products.482"),
+      t("products.483"),
+      t("products.484"),
     ],
-    "detailAdditional": "농약의 사용량을 줄여 생태환경 및 친환경 농작물 재배로 인한 농가 소득증대에 크게 기여할 수 있는 우수한 제품입니다.",
-    "casePhotos": [
+    casePhotos: [
       {
-        "src": "/images/cases/house-trap-gallery/case-01.jpg",
-        "alt": "노란색·흰색 점착판 설치",
-        "caption": "노란색·흰색 점착판 설치"
+        src: "/images/cases/dajaba-1.jpg",
+        alt: t("products.485"),
+        caption: t("products.485"),
+      },
+    ],
+  },
+  {
+    id: "fly-hunter",
+    title: t("products.486"),
+    category: t("products.476"),
+    description:
+      t("products.487"),
+    summary: t("products.488"),
+    image: "/images/products/fly-hunter.jpg",
+    detail:
+      t("products.489"),
+    usage:
+      t("products.490"),
+    cases: t("products.491"),
+    specs: [
+      t("products.492"),
+      t("products.493"),
+    ],
+  },
+  {
+    id: "house-trap",
+    title: t("products.494"),
+    category: t("products.495"),
+    description:
+      t("products.496"),
+    summary: t("products.497"),
+    image: "/images/products/housetrap.png",
+    detail:
+      t("products.498"),
+    usage:
+      t("products.499"),
+    cases: t("products.500"),
+    specs: [
+      t("products.501"),
+      t("products.502"),
+      t("products.503"),
+    ],
+    detailAdditional:
+      t("products.504"),
+    casePhotos: [
+      {
+        src: "/images/cases/house-trap-gallery/case-01.jpg",
+        alt: t("products.505"),
+        caption: t("products.505"),
       },
       {
-        "src": "/images/cases/house-trap-gallery/case-02.jpg",
-        "alt": "나뭇가지 점착판 설치",
-        "caption": "나뭇가지 점착판 설치"
-      }
-    ]
+        src: "/images/cases/house-trap-gallery/case-02.jpg",
+        alt: t("products.506"),
+        caption: t("products.506"),
+      },
+    ],
   },
   {
-    "id": "super-hunter",
-    "title": "슈퍼헌터",
-    "category": "도포형 점착제",
-    "description": "친환경 무공해 제품으로 인체 및 동식물에 무해한 선진국형 제품입니다.",
-    "summary": "쥐, 파리, 바퀴 등 유해충을 박멸에 도포 가능한 다목적 초강력 무독성 끈끈이 원액",
-    "image": "/images/products/super-hunter.jpg",
-    "detail": "친환경 무공해 제품으로 인체 및 동식물에 무해한 선진국형 제품입니다.\n최신기술을 적용한 초강력 점착제 및 유인제를 함유하여 기존 타사의 제품과는 차원을 달리합니다.\n사계절 온도 변화에 영향을 받지않고 오랜 점착력을 유지하며 쥐, 파리, 바퀴, 기타 유해해충을 강력하게 점착시킵니다.\n\n사료포대 및 비닐, 파지의 코팅이 되어있는 면에 상온에서 간편하게 도포하여 해충 구제가 필요한 장소에 두면 5~10분 후에 강력한 점착제가 됩니다.\n축사, 농가, 과수원(동면후 해충의 나무 오름방지), 위생업체, 식품공장, 하우스 등 해충구제가 필요한 곳에 사용하시면 청결한 환경과 질병 예방에 큰 효과를 보실 수 있습니다.",
-    "usage": "1. 비닐 또는 사료포대의 코팅이 된 부분에 원액을 헤라로 얇게 도포합니다.\n2. 5~10분 경과 후 강력한 점착제가 됩니다.\n3. 쥐, 파리, 바퀴 등 서식하는 장소에 놓아 둡니다.",
-    "cases": "쥐·파리·바퀴 등 유해해충 포획 사례",
-    "features": [
-      "사료포대나 파지 등 상온에서 간편하게 도포 가능하며 점착력이 강력하고 오랜 지속성을 갖습니다.",
-      "사계절 환경조건에 영향을 받지 않습니다.",
-      "보다 경제적으로 해충 퇴치에 편리하게 사용할 수 있습니다.",
-      "선진국형 친환경적 무공해, 무독성입니다."
+    id: "super-hunter",
+    title: t("CompanyPage.035"),
+    category: t("products.507"),
+    description:
+      t("products.508"),
+    summary:
+      t("products.509"),
+    image: "/images/products/super-hunter.jpg",
+    detail:
+      t("products.510"),
+    usage:
+      t("products.511"),
+    cases: t("products.512"),
+    features: [
+      t("products.513"),
+      t("products.514"),
+      t("products.515"),
+      t("products.516"),
     ],
-    "locations": [
-      "축사농가, 과수원(동면 후 해충의 나무오름 방지), 수산물 가공공장, 농산물 창고, 위생업체 등 쥐, 파리, 바퀴, 말벌 등 해충 구제가 필요로 하는 곳"
+    locations: [
+      t("products.517"),
     ],
-    "precautions": [
-      "직사광선을 피해 사용하십시오.",
-      "개봉 후 반드시 뚜껑을 닫아 그늘진 곳에 보관하여 주십시오.",
-      "인체 및 동물의 털에 묻었을 때 식용유나 기타 오일로 닦으신 다음 비누로 씻어 주십시오."
+    precautions: [
+      t("products.518"),
+      t("products.519"),
+      t("products.471"),
     ],
-    "specs": [
-      "포장단위 : 1000mL×20=20L/BOX",
-      "크기 : 490×325×225/BOX",
-      "중량 : 18kg/BOX"
-    ]
-  }
-]
+    specs: [
+      t("products.472"),
+      t("products.473"),
+      t("products.474"),
+    ],
+  },
+];
 
 export const productTabs = [
   {
-    "id": "intro",
-    "label": "제품소개"
+    id: "intro",
+    label: t("ProductDetail.188"),
   },
   {
-    "id": "usage",
-    "label": "사용·설치방법"
+    id: "usage",
+    label: t("ProductDetail.192"),
   },
   {
-    "id": "cases",
-    "label": "설치사례"
+    id: "cases",
+    label: t("ProductDetail.194"),
   },
   {
-    "id": "delivery",
-    "label": "납품실적"
-  }
-]
+    id: "delivery",
+    label: t("CompanyPage.027"),
+  },
+];

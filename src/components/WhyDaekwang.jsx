@@ -1,3 +1,4 @@
+import { t } from "@/i18n";
 import { ClipboardCheck, Factory, Layers3 } from "lucide-react"
 import { companyFacts } from "@/data/delivery"
 
@@ -10,14 +11,8 @@ export default function WhyDaekwang() {
         <div className="grid gap-10 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16">
           <div>
             <p className="text-sm font-semibold uppercase tracking-[0.16em] text-forest">DAEKWANG INDUSTRIAL</p>
-            <h2 className="mt-3 text-3xl font-bold leading-tight tracking-tight text-ink lg:text-5xl">
-              제품부터 납품 정보까지,
-              <br className="hidden lg:block" />
-              확인된 내용을 담았습니다.
-            </h2>
-            <p className="mt-5 max-w-xl text-base leading-relaxed text-ink-soft lg:text-lg">
-              대광산업이 제공하는 제품과 공개된 공급 정보를 한 곳에서 확인할 수 있습니다.
-            </p>
+            <h2 className="mt-3 text-3xl font-bold leading-tight tracking-tight text-ink lg:text-5xl">{t("WhyDaekwang.224")}<br className="hidden lg:block" />{t("WhyDaekwang.225")}</h2>
+            <p className="mt-5 max-w-xl text-base leading-relaxed text-ink-soft lg:text-lg">{t("WhyDaekwang.226")}</p>
           </div>
 
           <div className="grid gap-3 sm:grid-cols-3">
