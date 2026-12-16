@@ -1,4 +1,5 @@
 import { t } from "@/i18n";
+import { assetUrl } from "@/lib/urls";
 import { Factory, Landmark, Leaf, Sprout } from "lucide-react"
 
 const strengths = [
@@ -20,11 +21,11 @@ export default function HomeFieldImages() {
 
         <div className="mt-10 grid gap-3 sm:mt-12 sm:grid-cols-[1.8fr_0.9fr] sm:gap-4 lg:mt-14">
           <figure className="group relative aspect-[4/3] overflow-hidden rounded-2xl bg-[#d7d4c9] sm:aspect-[1.6/1]">
-            <img src="/images/hero-greenhouse.jpg" alt={t("HomeFieldImages.105")} className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.025]" />
+            <img src={assetUrl("/images/hero-greenhouse.jpg")} alt={t("HomeFieldImages.105")} className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.025]" />
             <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/60 to-transparent px-5 pb-4 pt-20 text-sm font-medium text-white sm:px-7 sm:pb-6">{t("HomeFieldImages.106")}</figcaption>
           </figure>
           <figure className="group relative aspect-[4/3] overflow-hidden rounded-2xl bg-[#d7d4c9] sm:aspect-auto sm:min-h-full">
-            <img src="/images/cases/super-roll-trap-effect-orchard.jpg" alt={t("HomeFieldImages.107")} className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.025]" />
+            <img src={assetUrl("/images/cases/super-roll-trap-effect-orchard.jpg")} alt={t("HomeFieldImages.107")} className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.025]" />
             <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/60 to-transparent px-5 pb-4 pt-20 text-sm font-medium text-white sm:px-6 sm:pb-6">{t("HomeFieldImages.108")}</figcaption>
           </figure>
         </div>

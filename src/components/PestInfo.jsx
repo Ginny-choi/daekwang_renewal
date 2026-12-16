@@ -1,4 +1,5 @@
 import { localePath, t } from "@/i18n";
+import { assetUrl } from "@/lib/urls";
 import { usePageState } from "@/i18n/usePageState";
 
 const pests = [
@@ -8,7 +9,7 @@ const pests = [
     heading: t("PestInfo.124"),
     description:
       t("PestInfo.125"),
-    image: "/images/pests/mouse-simple-v2.png",
+    image: assetUrl("/images/pests/mouse-simple-v2.png"),
   },
   {
     id: "cockroach",
@@ -16,7 +17,7 @@ const pests = [
     heading: t("PestInfo.127"),
     description:
       t("PestInfo.128"),
-    image: "/images/pests/cockroach-simple-v2.png",
+    image: assetUrl("/images/pests/cockroach-simple-v2.png"),
   },
   {
     id: "lanternfly",
@@ -24,7 +25,7 @@ const pests = [
     heading: t("PestInfo.130"),
     description:
       t("PestInfo.131"),
-    image: "/images/pests/lanternfly-simple-v2.png",
+    image: assetUrl("/images/pests/lanternfly-simple-v2.png"),
     products: [{ id: "dajaba-roll-trap", title: t("CompanyPage.034") }, { id: "super-roll-trap", title: t("PestInfo.132") }],
   },
   {
@@ -33,7 +34,7 @@ const pests = [
     heading: t("PestInfo.134"),
     description:
       t("PestInfo.135"),
-    image: "/images/pests/fly-simple-v2.png",
+    image: assetUrl("/images/pests/fly-simple-v2.png"),
   },
   {
     id: "oak-wilt",
@@ -119,7 +120,7 @@ export default function PestInfo() {
                         ].map(([file, alt]) => (
                           <img
                             key={file}
-                            src={`/images/pests/lanternfly/${file}`}
+                            src={assetUrl(`/images/pests/lanternfly/${file}`)}
                             alt={alt}
                             className="h-auto w-full"
                             loading="lazy"
@@ -152,7 +153,7 @@ export default function PestInfo() {
                           ].map(([file, alt]) => (
                             <img
                               key={file}
-                              src={`/images/pests/oak-wilt/${file}`}
+                              src={assetUrl(`/images/pests/oak-wilt/${file}`)}
                               alt={alt}
                               className={`h-auto w-full ${file === "entry-hole.jpg" ? "sm:col-span-2" : ""}`}
                               loading="lazy"

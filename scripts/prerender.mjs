@@ -4,7 +4,7 @@ import React from 'react';
 import { renderToString } from 'react-dom/server';
 import { createServer } from 'vite';
 import { pageMetadata } from '../src/i18n/metadata.js';
-import { localizedPath } from '../src/i18n/routing.js';
+import { localizedPath, stripBasePath } from '../src/i18n/routing.js';
 
 const template = await fs.readFile('dist/index.html', 'utf8');
 const escape = text => text.replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
@@ -30,9 +30,9 @@ try {
           html = html.replace(/<script type="application\/ld\+json">.*?<\/script>/s,
             `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'Organization', name: 'Daekwang Industrial', telephone: '051-971-3353', address: { '@type': 'PostalAddress', streetAddress: '143-14, Maekdo-gil 415beon-gil', addressLocality: 'Gangseo-gu', addressRegion: 'Busan', addressCountry: 'KR' } })}</script>`);
         }
-        const target = path.join('dist', pathname, 'index.html');
+        const target = path.join('dist', stripBasePath(pathname), 'index.html');
         await fs.mkdir(path.dirname(target), { recursive: true });
-        await fs.writeFile(target, html);
+        await fs.writeFile(target, html.replace(/[ \t]+$/gm, ''));
         count++;
       }
     } finally { await server.close(); }

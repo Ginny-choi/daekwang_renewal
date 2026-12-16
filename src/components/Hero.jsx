@@ -1,4 +1,5 @@
 import { localePath, t } from "@/i18n";
+import { assetUrl } from "@/lib/urls";
 import { ArrowRight } from "lucide-react";
 
 export default function Hero() {
@@ -8,7 +9,7 @@ export default function Hero() {
       className="relative isolate flex min-h-[560px] items-end overflow-hidden bg-forest-deep sm:min-h-[640px] lg:min-h-[calc(100svh-5rem)]"
     >
       <img
-        src="/images/hero-greenhouse.jpg"
+        src={assetUrl("/images/hero-greenhouse.jpg")}
         alt={t("ApplicationCases.003")}
         className="absolute inset-0 -z-20 h-full w-full object-cover object-center"
       />

@@ -1,4 +1,5 @@
 import { t } from "@/i18n";
+import { assetUrl } from "@/lib/urls";
 // 제공 자료에 따른 제품 정보
 export const products = [
   {
@@ -8,7 +9,7 @@ export const products = [
     description:
       t("products.407"),
     summary: t("products.408"),
-    image: "/images/products/super-roll-trap.jpg",
+    image: assetUrl("/images/products/super-roll-trap.jpg"),
     detail:
       t("products.409"),
     usage:
@@ -18,63 +19,63 @@ export const products = [
     specs: [t("products.412"), t("products.413"), t("products.414")],
     casePhotos: [
       {
-        src: "/images/cases/super-roll-gallery/case-01.jpg",
+        src: assetUrl("/images/cases/super-roll-gallery/case-01.jpg"),
         alt: t("products.415"),
         caption: t("products.416"),
       },
       {
-        src: "/images/cases/super-roll-gallery/case-02.jpg",
+        src: assetUrl("/images/cases/super-roll-gallery/case-02.jpg"),
         alt: t("products.417"),
         caption: t("products.418"),
       },
       {
-        src: "/images/cases/super-roll-gallery/case-03.jpg",
+        src: assetUrl("/images/cases/super-roll-gallery/case-03.jpg"),
         alt: t("products.419"),
         caption: t("products.420"),
       },
       {
-        src: "/images/cases/super-roll-gallery/case-04.jpg",
+        src: assetUrl("/images/cases/super-roll-gallery/case-04.jpg"),
         alt: t("products.421"),
         caption: t("products.422"),
       },
       {
-        src: "/images/cases/super-roll-gallery/case-05.jpg",
+        src: assetUrl("/images/cases/super-roll-gallery/case-05.jpg"),
         alt: t("products.423"),
         caption: t("products.424"),
       },
       {
-        src: "/images/cases/super-roll-gallery/case-06.jpg",
+        src: assetUrl("/images/cases/super-roll-gallery/case-06.jpg"),
         alt: t("products.425"),
         caption: t("products.426"),
       },
       {
-        src: "/images/cases/super-roll-gallery/case-07.jpg",
+        src: assetUrl("/images/cases/super-roll-gallery/case-07.jpg"),
         alt: t("products.427"),
         caption: t("products.428"),
       },
       {
-        src: "/images/cases/super-roll-gallery/case-08.jpg",
+        src: assetUrl("/images/cases/super-roll-gallery/case-08.jpg"),
         alt: t("products.429"),
         caption: t("products.430"),
       },
       {
-        src: "/images/cases/super-roll-gallery/case-09.jpg",
+        src: assetUrl("/images/cases/super-roll-gallery/case-09.jpg"),
         alt: t("products.431"),
         caption: t("products.432"),
         thumbnailScale: 1.9,
       },
       {
-        src: "/images/cases/super-roll-trap-install.jpg",
+        src: assetUrl("/images/cases/super-roll-trap-install.jpg"),
         alt: t("products.433"),
         caption: t("products.434"),
       },
       {
-        src: "/images/cases/super-roll-trap-effect-orchard.jpg",
+        src: assetUrl("/images/cases/super-roll-trap-effect-orchard.jpg"),
         alt: t("HomeFieldImages.107"),
         caption: t("products.435"),
       },
       {
-        src: "/images/cases/super-roll-trap-effect-peach.jpg",
+        src: assetUrl("/images/cases/super-roll-trap-effect-peach.jpg"),
         alt: t("products.436"),
         caption: t("products.437"),
       },
@@ -93,7 +94,7 @@ export const products = [
     description:
       t("products.442"),
     summary: t("products.443"),
-    image: "/images/products/dajaba-roll-trap.jpg",
+    image: assetUrl("/images/products/dajaba-roll-trap.jpg"),
     detail:
       t("products.444"),
     usage:
@@ -102,37 +103,37 @@ export const products = [
     specs: [t("products.447"), t("products.448")],
     casePhotos: [
       {
-        src: "/images/cases/dajaba-roll-trap-gallery/case-01.jpg",
+        src: assetUrl("/images/cases/dajaba-roll-trap-gallery/case-01.jpg"),
         alt: t("products.449"),
         caption: t("products.449"),
       },
       {
-        src: "/images/cases/dajaba-roll-trap-gallery/case-02.jpg",
+        src: assetUrl("/images/cases/dajaba-roll-trap-gallery/case-02.jpg"),
         alt: t("products.450"),
         caption: t("products.450"),
       },
       {
-        src: "/images/cases/dajaba-roll-trap-gallery/case-03.jpg",
+        src: assetUrl("/images/cases/dajaba-roll-trap-gallery/case-03.jpg"),
         alt: t("products.451"),
         caption: t("products.451"),
       },
       {
-        src: "/images/cases/dajaba-roll-trap-gallery/case-04.jpg",
+        src: assetUrl("/images/cases/dajaba-roll-trap-gallery/case-04.jpg"),
         alt: t("products.452"),
         caption: t("products.452"),
       },
       {
-        src: "/images/cases/dajaba-roll-trap-gallery/case-05.jpg",
+        src: assetUrl("/images/cases/dajaba-roll-trap-gallery/case-05.jpg"),
         alt: t("products.453"),
         caption: t("products.453"),
       },
       {
-        src: "/images/cases/dajaba-roll-trap-gallery/case-06.jpg",
+        src: assetUrl("/images/cases/dajaba-roll-trap-gallery/case-06.jpg"),
         alt: t("products.454"),
         caption: t("products.454"),
       },
       {
-        src: "/images/cases/dajaba-roll-trap-gallery/case-07.jpg",
+        src: assetUrl("/images/cases/dajaba-roll-trap-gallery/case-07.jpg"),
         alt: t("products.455"),
         caption: t("products.455"),
       },
@@ -154,7 +155,7 @@ export const products = [
     description: t("products.464"),
     summary:
       t("products.465"),
-    image: "/images/products/al-super-hunter.jpg",
+    image: assetUrl("/images/products/al-super-hunter.jpg"),
     detail:
       t("products.466"),
     usage:
@@ -179,7 +180,7 @@ export const products = [
     category: t("products.476"),
     description: t("products.477"),
     summary: t("products.478"),
-    image: "/images/products/dajaba-v1.png",
+    image: assetUrl("/images/products/dajaba-v1.png"),
     detail:
       t("products.479"),
     usage:
@@ -192,7 +193,7 @@ export const products = [
     ],
     casePhotos: [
       {
-        src: "/images/cases/dajaba-1.jpg",
+        src: assetUrl("/images/cases/dajaba-1.jpg"),
         alt: t("products.485"),
         caption: t("products.485"),
       },
@@ -205,7 +206,7 @@ export const products = [
     description:
       t("products.487"),
     summary: t("products.488"),
-    image: "/images/products/fly-hunter.jpg",
+    image: assetUrl("/images/products/fly-hunter.jpg"),
     detail:
       t("products.489"),
     usage:
@@ -223,7 +224,7 @@ export const products = [
     description:
       t("products.496"),
     summary: t("products.497"),
-    image: "/images/products/housetrap.png",
+    image: assetUrl("/images/products/housetrap.png"),
     detail:
       t("products.498"),
     usage:
@@ -238,12 +239,12 @@ export const products = [
       t("products.504"),
     casePhotos: [
       {
-        src: "/images/cases/house-trap-gallery/case-01.jpg",
+        src: assetUrl("/images/cases/house-trap-gallery/case-01.jpg"),
         alt: t("products.505"),
         caption: t("products.505"),
       },
       {
-        src: "/images/cases/house-trap-gallery/case-02.jpg",
+        src: assetUrl("/images/cases/house-trap-gallery/case-02.jpg"),
         alt: t("products.506"),
         caption: t("products.506"),
       },
@@ -257,7 +258,7 @@ export const products = [
       t("products.508"),
     summary:
       t("products.509"),
-    image: "/images/products/super-hunter.jpg",
+    image: assetUrl("/images/products/super-hunter.jpg"),
     detail:
       t("products.510"),
     usage:

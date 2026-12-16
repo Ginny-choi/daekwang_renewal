@@ -1,5 +1,6 @@
 import { t } from "@/i18n";
 import { site } from "@/data/site";
+import { assetUrl } from "@/lib/urls";
 
 export default function Footer() {
   return (

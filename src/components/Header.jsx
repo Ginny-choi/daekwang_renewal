@@ -4,8 +4,9 @@ import { useEffect, useState } from "react";
 import { Menu, X, Phone } from "lucide-react";
 import { buttonVariants } from "@/components/ui/button";
 import { navItems, site } from "@/data/site";
+import { assetUrl } from "@/lib/urls";
 
-const LOGO_IMAGE = "/logo.png";
+const LOGO_IMAGE = assetUrl("/logo.png");
 
 export default function Header() {
   const [open, setOpen] = useState(false);
@@ -47,7 +48,7 @@ export default function Header() {
               <li key={`${item.label}-${i}`}>
                 <a
                   href={localePath(`/${item.href}`)}
-                  className="text-base font-medium text-ink transition-colors hover:text-forest lg:text-[17px]"
+                  className="whitespace-nowrap text-base font-medium text-ink transition-colors hover:text-forest lg:text-[17px]"
                 >
                   {item.label}
                 </a>
@@ -56,17 +57,16 @@ export default function Header() {
           </ul>
         </nav>
 
-        {/* 데스크톱/태블릿 우측 액션 */}
-        <div className="hidden items-center gap-4 md:flex lg:gap-5">
+        {/* 언어 전환 다음에 간격을 두고, 전화 문의를 맨 오른쪽에 배치한다. */}
+        <div className="ml-3 flex shrink-0 items-center gap-3 lg:gap-8">
+          {languageLink}
           <a
             href={site.phoneHref}
-            className={buttonVariants({ variant: "primary" })}
+            className={buttonVariants({ variant: "primary", className: "hidden lg:inline-flex" })}
           >
-            <Phone className="h-4 w-4" aria-hidden="true" />{t("FAQ.080")}</a>
-        </div>
-
-        <div className="ml-3 flex items-center gap-3">
-          {languageLink}
+            <Phone className="h-4 w-4" aria-hidden="true" />
+            {t("FAQ.080")}
+          </a>
         {/* 모바일에서만 햄버거 메뉴를 쓴다 */}
         <button
           type="button"

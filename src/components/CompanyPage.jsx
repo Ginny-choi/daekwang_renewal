@@ -1,4 +1,5 @@
 import { t } from "@/i18n";
+import { assetUrl } from "@/lib/urls";
 import { usePageState } from "@/i18n/usePageState";
 import ProcurementInfo from "./ProcurementInfo";
 import Directions from "./Directions";
@@ -40,27 +41,27 @@ const certificates = [
   {
     title: t("CompanyPage.029"),
     detail: t("CompanyPage.030"),
-    src: "/images/certificates/patent.png",
+    src: assetUrl("/images/certificates/patent.png"),
   },
   {
     title: t("CompanyPage.031"),
     detail: t("CompanyPage.032"),
-    src: "/images/certificates/super-hunter-adhesive-test.png",
+    src: assetUrl("/images/certificates/super-hunter-adhesive-test.png"),
   },
   {
     title: t("CompanyPage.031"),
     detail: t("CompanyPage.033"),
-    src: "/images/certificates/super-roll-adhesive-test.png",
+    src: assetUrl("/images/certificates/super-roll-adhesive-test.png"),
   },
   {
     title: t("CompanyPage.031"),
     detail: t("CompanyPage.034"),
-    src: "/images/certificates/dajaba-roll-test.png",
+    src: assetUrl("/images/certificates/dajaba-roll-test.png"),
   },
   {
     title: t("CompanyPage.031"),
     detail: t("CompanyPage.035"),
-    src: "/images/certificates/super-hunter-test.png",
+    src: assetUrl("/images/certificates/super-hunter-test.png"),
   },
 ];
 
@@ -174,7 +175,7 @@ export default function CompanyPage() {
     <main className="bg-white pb-20">
       <section className="relative isolate flex min-h-[360px] items-end overflow-hidden bg-forest-deep sm:min-h-[430px]">
         <img
-          src="/images/company/forest-environment.png"
+          src={assetUrl("/images/company/forest-environment.png")}
           alt={t("CompanyPage.047")}
           className="absolute inset-0 -z-20 h-full w-full object-cover"
         />

@@ -1,4 +1,5 @@
 import { t } from "@/i18n";
+import { assetUrl } from "@/lib/urls";
 // 사용 장소를 중심으로 정리한다. 공공기관은 장소가 아니라 구매 고객이다.
 export const fields = [
   {
@@ -10,7 +11,7 @@ export const fields = [
     id: "greenhouse",
     title: t("ApplicationCases.001"),
     description: t("fields.386"),
-    image: "/images/hero-main-2.jpg",
+    image: assetUrl("/images/hero-main-2.jpg"),
     imageAlt: t("fields.387"),
   },
   {

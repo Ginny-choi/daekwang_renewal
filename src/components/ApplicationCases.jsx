@@ -1,4 +1,5 @@
 import { t } from "@/i18n";
+import { assetUrl } from "@/lib/urls";
 import { ArrowUpRight } from "lucide-react"
 import { deliveryStats } from "@/data/delivery"
 import PhotoPlaceholder from "./PhotoPlaceholder"
@@ -8,7 +9,7 @@ const cases = [
     id: "greenhouse",
     title: t("ApplicationCases.001"),
     caption: t("ApplicationCases.002"),
-    image: "/images/hero-main-2.jpg",
+    image: assetUrl("/images/hero-main-2.jpg"),
     alt: t("ApplicationCases.003"),
   },
   { id: "forest", title: t("ApplicationCases.004"), caption: t("ApplicationCases.005") },

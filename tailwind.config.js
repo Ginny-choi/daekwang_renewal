@@ -5,8 +5,8 @@ export default {
     extend: {
       colors: {
         forest: {
-          DEFAULT: "#505B1D",
-          deep: "#0f3d21",
+          DEFAULT: "#0f3d21",
+          deep: "#505B1D",
           light: "#1b6b3a",
         },
         ink: {

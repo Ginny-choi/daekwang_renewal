@@ -1,4 +1,5 @@
 import { localePath, t } from "@/i18n";
+import { assetUrl } from "@/lib/urls";
 import { ArrowUpRight } from "lucide-react"
 
 const imageClass = "h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.025]"
@@ -17,11 +18,11 @@ export default function HomeProductShowcases() {
             </div>
             <div className="order-1 grid grid-cols-[0.85fr_1.15fr] items-stretch gap-3 sm:gap-4 lg:order-2">
               <figure className="group relative aspect-[0.78/1] overflow-hidden rounded-2xl bg-[#d7d4c9]">
-                <img src="/images/cases/dajaba-roll-trap-install.jpg" alt={t("HomeProductShowcases.112")} className={imageClass} />
+                <img src={assetUrl("/images/cases/dajaba-roll-trap-install.jpg")} alt={t("HomeProductShowcases.112")} className={imageClass} />
                 <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/65 to-transparent px-3 pb-4 pt-16 text-xs font-medium text-white sm:px-5 sm:text-sm">{t("HomeProductShowcases.113")}</figcaption>
               </figure>
               <figure className="group relative aspect-[0.95/1] overflow-hidden rounded-2xl bg-[#d7d4c9] sm:aspect-[1.15/1]">
-                <img src="/images/cases/dajaba-roll-trap-capture.jpg" alt={t("HomeProductShowcases.114")} className={imageClass} />
+                <img src={assetUrl("/images/cases/dajaba-roll-trap-capture.jpg")} alt={t("HomeProductShowcases.114")} className={imageClass} />
                 <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/65 to-transparent px-3 pb-4 pt-16 text-xs font-medium text-white sm:px-5 sm:text-sm">{t("HomeProductShowcases.115")}</figcaption>
               </figure>
             </div>
@@ -37,7 +38,7 @@ export default function HomeProductShowcases() {
           </header>
           <div className="grid items-center gap-8 lg:grid-cols-[1.35fr_0.75fr] lg:gap-16">
             <figure className="group relative aspect-[1.2/1] overflow-hidden rounded-2xl bg-[#d7d4c9] sm:aspect-[1.55/1]">
-              <img src="/images/cases/house-trap-field.jpg" alt={t("HomeProductShowcases.118")} className={imageClass} />
+              <img src={assetUrl("/images/cases/house-trap-field.jpg")} alt={t("HomeProductShowcases.118")} className={imageClass} />
               <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/65 to-transparent px-5 pb-4 pt-20 text-sm font-medium text-white sm:px-7 sm:pb-6">{t("HomeProductShowcases.119")}</figcaption>
             </figure>
             <div>

@@ -1,4 +1,5 @@
 import { localePath, t } from "@/i18n";
+import { assetUrl } from "@/lib/urls";
 import { ArrowRight } from "lucide-react"
 
 const groups = [
@@ -7,7 +8,7 @@ const groups = [
     number: "01",
     title: t("ProductFamilies.198"),
     description: t("ProductFamilies.199"),
-    image: "/images/products/super-roll-trap.jpg",
+    image: assetUrl("/images/products/super-roll-trap.jpg"),
     imageAlt: t("ProductFamilies.200"),
   },
   {
@@ -15,7 +16,7 @@ const groups = [
     number: "02",
     title: t("ProductFamilies.201"),
     description: t("ProductFamilies.202"),
-    image: "/images/products/fly-hunter.jpg",
+    image: assetUrl("/images/products/fly-hunter.jpg"),
     imageAlt: t("ProductFamilies.203"),
   },
 ]
